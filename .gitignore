@@ -1,0 +1,34 @@
+# Build outputs
+build/
+.android/
+.ios/
+.web/
+
+# Flutter/Pub
+.pub-cache/
+.packages
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+pubspec.lock
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# Environment
+.env
+.env.local
+
+# Secrets
+*.jks
+*.keystore
+key.jks
